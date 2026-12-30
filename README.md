@@ -22,9 +22,11 @@ Bedouin restaurant site with a cart and WhatsApp ordering.
 
 Gifts shop: trays, laser-cut wooden plaques, and printed mugs.
 
-**[بصمجة زون · Bsmaga Zone](https://bsmaga-zone.vercel.app)** · [الكود / code](https://github.com/hazemantr217/BsmagaZone)
+**[بصمجة زون · Bsmaga Zone](https://bsmaga-zone.vercel.app)**
 
 منصة امتحانات تفاعلية عربية لمقررات الخدمة الاجتماعية.
+
+الكود: [github.com/hazemantr217/BsmagaZone](https://github.com/hazemantr217/BsmagaZone)
 
 Arabic interactive exam platform for social-work courses.
 
